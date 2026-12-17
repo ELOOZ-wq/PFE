@@ -4,9 +4,11 @@
   "private": true,
   "description": "Serveur Node.js de la plateforme CMRL (API, ingestion des journaux Wazuh)",
   "scripts": {
-    "init-base": "node script/init_base.js"
+    "init-base": "node script/init_base.js",
+    "connecteur": "node src/services/connecteur_wazuh.js"
   },
   "dependencies": {
+    "axios": "^1.22.0",
     "dotenv": "^16.4.5",
     "mongodb": "^6.10.0"
   }
