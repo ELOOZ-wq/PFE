@@ -1,0 +1,14 @@
+# Base de données MongoDB de la plateforme CMRL
+# Démarrage : docker compose up -d mongodb
+services:
+  mongodb:
+    image: mongo:7
+    container_name: cmrl-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - donnees_mongodb:/data/db
+
+volumes:
+  donnees_mongodb:
