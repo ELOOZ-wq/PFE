@@ -1,0 +1,12 @@
+﻿node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+.DS_Store
