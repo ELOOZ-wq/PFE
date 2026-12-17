@@ -1,0 +1,13 @@
+{
+  "name": "cmrl-serveur",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serveur Node.js de la plateforme CMRL (API, ingestion des journaux Wazuh)",
+  "scripts": {
+    "init-base": "node script/init_base.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^7.10.1"
+  }
+}
